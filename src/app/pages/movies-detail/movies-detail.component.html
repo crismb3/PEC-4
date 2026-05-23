@@ -1,0 +1,36 @@
+<button mat-raised-button color="primary" (click)="goBack()">
+    Volver
+</button>
+
+<div class="container mt-5">
+  @if(movieDetail()){
+    <div class="row animate__animated animate__bounce animate__fadeIn">
+      <div class="col-md-9">
+        <h1>{{ movieDetail().title }}</h1>
+        <p><strong>Identifier:</strong> {{ movieDetail().id }}</p>
+
+        <p><strong>Release date:</strong> {{ movieDetail().release_date }}</p>
+
+        <mat-expansion-panel>
+            <mat-expansion-panel-header>
+                <mat-panel-title>Show all details</mat-panel-title>
+            </mat-expansion-panel-header>        
+
+        <p><strong>Vote average:</strong> {{ movieDetail().vote_average }}</p>
+        
+        <p><strong>Overview:</strong></p>
+        <p>{{ movieDetail().overview }}</p>
+
+        <div class="mt-4 mb-4">
+          <p><strong>Poster:</strong></p>
+          <img 
+            style="width: 300px; height: auto;" 
+            class="rounded shadow-sm" 
+            [src]="'https://image.tmdb.org/t/p/w500' + movieDetail().poster_path" 
+            alt="poster-test" />
+        </div>
+        </mat-expansion-panel>
+      </div>
+    </div>
+  }
+</div>

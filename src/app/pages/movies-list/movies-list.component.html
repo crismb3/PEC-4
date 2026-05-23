@@ -1,0 +1,33 @@
+@if (loading()) {
+    <div style="display: flex; justify-content: center; align-items: center; height: 300px; width: 100%;">
+        <mat-spinner></mat-spinner>
+    </div>
+} 
+@else {
+    <div class="container animate__animated animate__fadeIn">
+        
+        <div class="d-flex justify-content-between mb-4">
+            <h1>Lista de películas</h1>
+            
+            <div class="btn-group" role="group">
+                <button type="button" class="btn btn-outline-primary" [class.active]="vista() === 'tabla'" (click)="vista.set('tabla')">Tabla
+                </button>
+                <button type="button" class="btn btn-outline-primary" [class.active]="vista() === 'cards'" (click)="vista.set('cards')">Cards
+                </button>
+            </div>
+        </div>
+
+        @if (vista() === 'tabla') {
+            <app-movie-grid [movies]="movies()"></app-movie-grid>
+        } 
+        @else {
+            <div class="row g-3">
+                @for (element of movies(); track element.id) {
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <app-movie-card [movie]="element"></app-movie-card>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+}        
