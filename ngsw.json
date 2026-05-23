@@ -1,0 +1,103 @@
+{
+  "configVersion": 1,
+  "timestamp": 1779561647924,
+  "index": "/PEC-4/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/PEC-4/chunk-GE4ERBTG.js",
+        "/PEC-4/chunk-O2B6PRRQ.js",
+        "/PEC-4/favicon.ico",
+        "/PEC-4/index.html",
+        "/PEC-4/main-LVQZTQMS.js",
+        "/PEC-4/manifest.webmanifest",
+        "/PEC-4/polyfills-FFHMD2TL.js",
+        "/PEC-4/styles-2Y53QR6P.css"
+      ],
+      "patterns": [
+        "https:\\/\\/cdn\\.jsdelivr\\.net\\/npm\\/bootstrap@5\\.0\\.2\\/dist\\/css\\/bootstrap\\.min\\.css"
+      ]
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/PEC-4/assets/css/animate.css",
+        "/PEC-4/assets/icons/icon-128x128.png",
+        "/PEC-4/assets/icons/icon-144x144.png",
+        "/PEC-4/assets/icons/icon-152x152.png",
+        "/PEC-4/assets/icons/icon-192x192.png",
+        "/PEC-4/assets/icons/icon-384x384.png",
+        "/PEC-4/assets/icons/icon-512x512.png",
+        "/PEC-4/assets/icons/icon-72x72.png",
+        "/PEC-4/assets/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "photos-api",
+      "patterns": [
+        "https:\\/\\/api\\.themoviedb\\.org\\/.*",
+        "https:\\/\\/image\\.tmdb\\.org\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 3600000,
+      "timeoutMs": 2000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/PEC-4/assets/css/animate.css": "2c6d1c4851293ff192e130af02787fbebca0c5a6",
+    "/PEC-4/assets/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/PEC-4/assets/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/PEC-4/assets/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/PEC-4/assets/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/PEC-4/assets/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/PEC-4/assets/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/PEC-4/assets/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/PEC-4/assets/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/PEC-4/chunk-GE4ERBTG.js": "6d5a130c1af4aa7d7a60d24dd83c8978e549cf36",
+    "/PEC-4/chunk-O2B6PRRQ.js": "b08cccb144a661dd5f5c3baa5f4be788d88e05e7",
+    "/PEC-4/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/PEC-4/index.html": "99e45f3b514bca4bfc0357c97eb936997055b470",
+    "/PEC-4/main-LVQZTQMS.js": "1a575156e7a32c992cbe473e508625fa1c2ec03c",
+    "/PEC-4/manifest.webmanifest": "7d23a884addb95569286d94c250ed2282883a5c8",
+    "/PEC-4/polyfills-FFHMD2TL.js": "f49b49a155bc7d192db62a4c15d0a612b460a667",
+    "/PEC-4/styles-2Y53QR6P.css": "b784cf6db19156d969c7627dc084fbea0ad5d93b"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
